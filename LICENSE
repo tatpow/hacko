@@ -1,0 +1,50 @@
+Hacko Personal-Use License
+(Based on GNU AGPL-3.0 with Commercial Use Restriction)
+
+Copyright (c) 2026-2027 tatpow (Vadim)
+
+This is a custom source-available license based on the principles of the GNU
+Affero General Public License v3.0 (AGPL-3.0), with an explicit restriction
+prohibiting commercial use without prior written permission from the copyright
+holder. Because of this additional restriction, this license is not unmodified
+OSI-approved GNU AGPL-3.0.
+
+1. Personal, Non-Commercial Use Permitted
+You are granted a free, non-exclusive, revocable license to view, copy, modify,
+self-host, and run this software and its source code solely for your own
+personal, non-commercial use.
+
+2. Network Copyleft (AGPL-3.0 Principle)
+If you modify this software and distribute it or make it available to others
+over a computer network (including as a Telegram bot, Mini App, or web service),
+you must:
+  a) retain this license text and the original copyright notice;
+  b) clearly mark all modifications you made; and
+  c) make the complete corresponding source code of your modified version
+     available under the exact same license terms to every user who interacts
+     with it over the network.
+
+3. Commercial Use Prohibited Without Written Permission
+Any commercial use of this software, its source code, or any derivative work
+is strictly prohibited unless you have obtained prior, explicit written consent
+from the copyright holder (tatpow).
+
+Commercial use includes, without limitation:
+  a) selling, sublicensing, or reselling the software or access to it;
+  b) operating a paid or monetized Telegram bot, Mini App, API, or SaaS;
+  c) offering paid subscriptions, paywalls, or tiered plans built on this code;
+  d) running ad-supported, sponsored, or revenue-generating public deployments;
+  e) deploying, customizing, or hosting this software for clients, employers,
+     or internal business operations.
+
+4. No Warranty & Limitation of Liability
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+5. Licensing Inquiries
+To request commercial licensing permission, contact the repository owner on
+GitHub: @tatpow.

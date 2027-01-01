@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+data/
+*.db
+*.db-wal
+*.db-shm
+*.tar.gz
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
